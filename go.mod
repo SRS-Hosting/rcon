@@ -1,6 +1,6 @@
 module github.com/SRS-Hosting/rcon
 
-go 1.27
+go 1.27.5
 
 require (
 	github.com/USA-RedDragon/configulator/v2 v2.6.5
