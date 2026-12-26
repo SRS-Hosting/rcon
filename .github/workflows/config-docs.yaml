@@ -17,7 +17,7 @@ jobs:
     name: config docs
     permissions:
       contents: read
-    uses: USA-RedDragon/reusable-actions/.github/workflows/configulator-docs.yaml@7dfcd4d03a232b80c4a72939807acee25e331ac9 # v2.0.41
+    uses: USA-RedDragon/reusable-actions/.github/workflows/configulator-docs.yaml@194fb4a7e0de774f70035934b3bd1a9c222df4ad # v2.0.44
     with:
       dir: internal/config
       type: Config
